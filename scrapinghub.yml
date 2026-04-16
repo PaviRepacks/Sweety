@@ -1,6 +1,7 @@
 # Scrapinghub/Zyte deployment configuration
 projects:
   default:
+    id: sweety
     stack: scrapy:2.11-20240125
     requirements:
       file: requirements.txt
