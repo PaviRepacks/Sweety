@@ -174,7 +174,7 @@ class JsonExportPipeline:
     
     def open_spider(self, spider):
         timestamp = datetime.now().strftime('%Y%m%d_%H%M%S')
-        filename = f'/home/claude/sweety_crawler/data/output/products_{spider.name}_{timestamp}.jsonl'
+        filename = f'data/output/products_{spider.name}_{timestamp}.jsonl'
         self.file = open(filename, 'w', encoding='utf-8')
     
     def close_spider(self, spider):

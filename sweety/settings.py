@@ -104,7 +104,7 @@ ITEM_PIPELINES = {
 }
 
 # ==================== IMAGE PIPELINE SETTINGS ====================
-IMAGES_STORE = '/home/claude/sweety_crawler/data/images'
+IMAGES_STORE = 'data/images'
 IMAGES_URLS_FIELD = 'image_urls'
 IMAGES_RESULT_FIELD = 'images'
 IMAGES_THUMBS = {
@@ -124,7 +124,7 @@ RETRY_HTTP_CODES = [500, 502, 503, 504, 408, 429]
 # ==================== HTTPCACHE SETTINGS ====================
 HTTPCACHE_ENABLED = True
 HTTPCACHE_EXPIRATION_SECS = 86400  # 1 day
-HTTPCACHE_DIR = '/home/claude/sweety_crawler/data/httpcache'
+HTTPCACHE_DIR = 'data/httpcache'
 HTTPCACHE_IGNORE_HTTP_CODES = [404, 500, 502, 503]
 HTTPCACHE_STORAGE = 'scrapy.extensions.httpcache.FilesystemCacheStorage'
 
@@ -155,7 +155,7 @@ MONGODB_COLLECTION = "products"
 # ==================== EXPORT SETTINGS ====================
 FEED_EXPORT_ENCODING = 'utf-8'
 FEEDS = {
-    '/home/claude/sweety_crawler/data/output/products_%(time)s.jsonl': {
+    'data/output/products_%(time)s.jsonl': {
         'format': 'jsonlines',
         'encoding': 'utf-8',
         'store_empty': False,
@@ -171,7 +171,7 @@ FEEDS = {
 
 # ==================== LOGGING ====================
 LOG_LEVEL = 'INFO'
-LOG_FILE = '/home/claude/sweety_crawler/data/logs/scrapy.log'
+LOG_FILE = 'data/logs/scrapy.log'
 LOG_ENCODING = 'utf-8'
 LOG_STDOUT = False
 

@@ -1,0 +1,10 @@
+# Scrapinghub/Zyte deployment configuration
+projects:
+  default:
+    stack: scrapy:2.11-20240125
+    requirements:
+      file: requirements.txt
+    environment:
+      - ZYTE_API_KEY
+    build:
+      image: false
